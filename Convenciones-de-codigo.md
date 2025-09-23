@@ -1,22 +1,3 @@
-**DOCENTE:**  
-Ing. Vladimir Costas Jauregui  
-
-**ESTUDIANTES:**  
-
-- García Llanqui Jhunior Remberto  
-- Grajeda Herrera Diego Gualberto  
-- Limachi Martinez Pablo Hans  
-- Rafael Montaño Aaron David  
-
-**CARRERA:**  
-Ingeniería Informática  
-
-**MATERIA:**  
-Generación de Software  
-
-**Lugar:**  
-Cochabamba - Bolivia  
-
 ## 📂 Estructura del Proyecto
 
 El proyecto seguirá una arquitectura **monorepo** con separación clara entre **backend** y **frontend**.
