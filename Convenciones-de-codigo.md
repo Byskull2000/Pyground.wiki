@@ -146,7 +146,7 @@ Las APIs seguirán principios **RESTful** con endpoints semánticos:
 
 ## 🖊️ Estilo de Código
 
-- **ESLint** y **Prettier** para consistencia.
+- **ESLint** para consistencia.
 
 - Configuración estricta, priorizando legibilidad y mantenibilidad.
 
@@ -160,9 +160,7 @@ Se usará **Conventional Commits** y una estrategia de **GitFlow simplificado**.
 
   - `feat`: nueva funcionalidad
 
-  - `fix`: corrección de bug
-
-  - `docs`: documentación
+  - `fix`: corrección
 
 - **Ramas:**
 
@@ -178,7 +176,7 @@ Se usará **Conventional Commits** y una estrategia de **GitFlow simplificado**.
 
 ## 📝 Comentarios y Documentación
 
-- Documentación concisa pero completa.
+- Documentación concisa.
 
 - Comentarios inline → solo cuando el código no sea autoexplicativo.
 
