@@ -55,7 +55,7 @@ El proyecto seguirá una arquitectura **monorepo** con separación clara entre *
 - **Archivos y carpetas:** `kebab-case` → `user-service.ts`, `user-controller.ts`
 - **Componentes React:** `PascalCase` → `UserCard.tsx`
 - **Constantes y enums:** `UPPER_CASE` → `DEFAULT_PAGE_SIZE`
-- **Lenguaje empleado:** Predominantemente ingles, español en clases y atributos definidos (fidelidad al modelo)
+- **Lenguaje empleado:** Predominantemente `ingles`, `español` en clases y atributos definidos (fidelidad al modelo)
 
 ---
 
