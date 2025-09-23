@@ -6,12 +6,15 @@ El proyecto seguirá una arquitectura **monorepo** con separación clara entre *
 /project-root
 ├── backend/
 │ ├── src/
-│ │ ├── modules/
-│ │ │ └── user/
-│ │ │ ├── user.controller.ts
-│ │ │ ├── user.service.ts
-│ │ │ ├── user.repository.ts
-│ │ │ ├── user.routes.ts
+│ │ ├── controllers/
+│ │ │ └── user.controller.ts
+│ │ ├── services/
+│ │ │ └── user.service.ts
+│ │ ├── repositories/
+│ │ │ └── user.repository.ts
+│ │ ├── routes/
+│ │ │ └── user.routes.ts
+│ │ ├── types/
 │ │ │ └── user.types.ts
 │ │ ├── middlewares/
 │ │ ├── utils/
@@ -24,9 +27,6 @@ El proyecto seguirá una arquitectura **monorepo** con separación clara entre *
 ├── frontend/
 │ ├── src/
 │ │ ├── components/
-│ │ │ ├── atoms/
-│ │ │ ├── molecules/
-│ │ │ ├── organisms/
 │ │ │ └── templates/
 │ │ ├── features/
 │ │ │ └── user/
@@ -44,6 +44,7 @@ El proyecto seguirá una arquitectura **monorepo** con separación clara entre *
 ├── tsconfig.json
 ├── package.json
 └── README.md
+
 ```
 
 ---
@@ -82,7 +83,6 @@ Arquitectura en capas con separación clara entre responsabilidades:
 - **Service:** lógica de negocio.
 - **Repository:** acceso a base de datos vía Prisma.
 - **DTOs:** contrato de entrada/salida.
-- **Validator:** validación con `zod` o `class-validator`.
 
 **Ejemplo flujo:**  
 `pedido-routes.ts → pedido-controller.ts → pedido-service.ts → pedido-repository.ts → Prisma`
@@ -109,7 +109,7 @@ Arquitectura en capas con separación clara entre responsabilidades:
 
 Las APIs seguirán principios **RESTful** con endpoints semánticos:
 
-**/api/v1/pedidos/:id**
+**/api/v1/usuarios/:id**
 
 ### Respuestas JSON
 
@@ -118,7 +118,7 @@ Las APIs seguirán principios **RESTful** con endpoints semánticos:
   "success": true,
   "data": {
     "id": 1,
-    "status": "pending"
+    "status": true
   },
   "error": null
 }
@@ -162,8 +162,6 @@ Se usará **Conventional Commits** y una estrategia de **GitFlow simplificado**.
 
   - `fix`: corrección de bug
 
-  - `chore`: mantenimiento
-
   - `docs`: documentación
 
 - **Ramas:**
@@ -182,10 +180,6 @@ Se usará **Conventional Commits** y una estrategia de **GitFlow simplificado**.
 
 - Documentación concisa pero completa.
 
-- **JSDoc** en funciones complejas.
-
-- `README.md` en cada módulo con contexto.
-
 - Comentarios inline → solo cuando el código no sea autoexplicativo.
 
-- Documentación API → **Swagger** + **Postman collections**.
+- Documentación API → **Postman collections**.
