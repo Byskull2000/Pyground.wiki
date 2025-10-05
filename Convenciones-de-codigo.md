@@ -123,7 +123,8 @@ Arquitectura en capas con separación clara entre responsabilidades:
 - **Controller:** recibe request/response (sin lógica de negocio).
 - **Service:** lógica de negocio.
 - **Repository:** acceso a base de datos vía Prisma.
-- **DTOs:** contrato de entrada/salida.
+- **Types:** formatos de entrada/salida.
+- **Routes:** mapeo de rutas para consumo de servicios
 
 **Ejemplo flujo:**  
 `auth.routes.ts → auth.controller.ts → auth.service.ts → user.repository.ts → Prisma`
